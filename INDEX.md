@@ -1,0 +1,78 @@
+# Pattern Index
+
+24 patterns across 8 classes. Severity is the typical range when the
+pattern is exploitable as described — always prove impact on the actual
+target before claiming it.
+
+## vault-accounting
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 01 | [Vault donation breaks a strict share/balance invariant](patterns/01-vault-donation-invariant.md) | High (permanent DoS) to Critical |
+| 02 | [First-deposit inflation and virtual-offset inversion](patterns/02-vault-first-deposit-inflation.md) | High to Critical |
+| 03 | [Escrow credited from requested amount, not amount received](patterns/03-vault-fee-on-transfer-overcredit.md) | High to Critical |
+
+## lending
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 04 | [Dust borrow records zero debt (scaled-vs-display mismatch)](patterns/04-lending-dust-borrow-zero-debt.md) | High to Critical |
+| 05 | [Liquidation validates pre-state only (no post-state health check)](patterns/05-lending-liquidation-no-postcheck.md) | Medium to High |
+| 06 | [Single-pool spot price used as lending collateral price](patterns/06-lending-spot-price-collateral.md) | Critical |
+
+## flash-loan
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 07 | [Flash loan with an arbitrary call (pool executes attacker calldata)](patterns/07-flashloan-arbitrary-call.md) | Critical |
+| 08 | [Fixed flash-loan fee charged to the receiver, not the caller](patterns/08-flashloan-fee-to-receiver.md) | High |
+| 09 | [Flash-loan repayment checked on raw balance only (deposit-back)](patterns/09-flashloan-repay-raw-balance.md) | Critical |
+
+## oracle
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 10 | [Single-DEX spot price as pricing oracle](patterns/10-oracle-single-dex-spot.md) | High to Critical |
+| 11 | [TWAP with a single observation is a spot price](patterns/11-oracle-twap-single-observation.md) | High |
+| 12 | [Stale oracle price accepted without freshness checks](patterns/12-oracle-stale-price.md) | High |
+
+## access-control
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 13 | [receive()/fallback writes a privileged role with weaker checks](patterns/13-access-receive-ownership.md) | Critical |
+| 14 | [tx.origin used for authentication](patterns/14-access-tx-origin.md) | High |
+| 15 | [Uninitialised owner / typo'd constructor / re-runnable initializer](patterns/15-access-uninitialised-owner.md) | Critical |
+
+## signature
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 16 | [Unsigned metadata appended to a signature](patterns/16-signature-unsigned-metadata.md) | High |
+| 17 | [Refund/cancel path doesn't invalidate the spent credential](patterns/17-signature-refund-replay.md) | High |
+| 18 | [Merkle multiproof accepts duplicate leaf indices](patterns/18-signature-merkle-duplicate-leaf.md) | High |
+
+## reentrancy
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 19 | [External call before state update (classic reentrancy)](patterns/19-reentrancy-call-before-update.md) | Critical |
+| 20 | [Hand-rolled reentrancy guard that reads/writes different slots](patterns/20-reentrancy-broken-transient-guard.md) | High |
+| 21 | [Deferred claimed-bitmap write (batch claim replay in one call)](patterns/21-reentrancy-deferred-claimed-bitmap.md) | High to Critical |
+
+## rounding-precision
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 22 | [Scaled internal units vs display units mismatch](patterns/22-rounding-scaled-vs-display.md) | High |
+| 23 | [Reward-per-token truncation starves stakers](patterns/23-rounding-reward-per-token-truncation.md) | Medium to High |
+| 24 | [Per-item floor rounding vs aggregate liability](patterns/24-rounding-per-item-floor-vs-aggregate.md) | Medium to High |
+
+## How to use this index in an audit
+
+1. Identify the target's classes (vault? lending? staking? distributor?).
+2. Run each pattern's Detection greps for those classes.
+3. For every hit, write the hypothesis, then run the
+   [pre-audit checklist](checklists/PRE-AUDIT-CHECKLIST.md): mitigation
+   hunt, PoC, duplicate check, score.
+4. No PoC with numbers = no finding. Pattern matches alone prove nothing.
