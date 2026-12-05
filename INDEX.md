@@ -1,6 +1,6 @@
 # Pattern Index
 
-24 patterns across 8 classes. Severity is the typical range when the
+27 patterns across 11 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -67,6 +67,24 @@ target before claiming it.
 | 22 | [Scaled internal units vs display units mismatch](patterns/22-rounding-scaled-vs-display.md) | High |
 | 23 | [Reward-per-token truncation starves stakers](patterns/23-rounding-reward-per-token-truncation.md) | Medium to High |
 | 24 | [Per-item floor rounding vs aggregate liability](patterns/24-rounding-per-item-floor-vs-aggregate.md) | Medium to High |
+
+## governance
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 25 | [Governance voting power read at execution time (flash-loan voting)](patterns/25-governance-flashloan-voting.md) | Critical |
+
+## proxy-upgradeability
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 26 | [Proxy/implementation storage collision or uninitialized implementation](patterns/26-proxy-storage-collision.md) | Critical |
+
+## amm
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 27 | [AMM invariant checked with rounding in the trader's favor](patterns/27-amm-invariant-rounding.md) | High to Critical |
 
 ## How to use this index in an audit
 

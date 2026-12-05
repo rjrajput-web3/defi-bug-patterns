@@ -34,7 +34,7 @@ in `patterns/`; start from [`INDEX.md`](INDEX.md).
 
 | Path | What it is |
 |---|---|
-| `patterns/` | 24 patterns across 8 classes, one file each |
+| `patterns/` | 27 patterns across 11 classes, one file each |
 | `INDEX.md` | Full table: class, pattern, typical severity |
 | `checklists/PRE-AUDIT-CHECKLIST.md` | Run-before-you-report checklist: scope, mitigations, duplicates, proof |
 | `tools/pattern_search.py` | Stdlib CLI: list / search / show / classes |
@@ -50,7 +50,7 @@ Every pattern file follows the same structure:
 - **Fix** — the concrete patch.
 - **Audit checklist** — the checks to run on future targets.
 
-## The 8 classes
+## The 11 classes
 
 | Class | Patterns |
 |---|---|
@@ -62,6 +62,9 @@ Every pattern file follows the same structure:
 | `signature` | Unsigned metadata, refund-without-invalidation replay, Merkle duplicate leaves |
 | `reentrancy` | Call-before-update, broken transient guard, deferred claimed-bitmap |
 | `rounding-precision` | Scaled-vs-display mismatch, reward-per-token truncation, per-item floor vs aggregate |
+| `governance` | Flash-loan voting (no snapshot at proposal creation) |
+| `proxy-upgradeability` | Storage collisions, uninitialized implementation |
+| `amm` | Invariant rounding in the trader's favor |
 
 ## House rules for using these patterns
 
