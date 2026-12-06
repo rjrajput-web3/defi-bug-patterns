@@ -1,6 +1,6 @@
 # Pattern Index
 
-27 patterns across 11 classes. Severity is the typical range when the
+30 patterns across 13 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -35,6 +35,7 @@ target before claiming it.
 | 10 | [Single-DEX spot price as pricing oracle](patterns/10-oracle-single-dex-spot.md) | High to Critical |
 | 11 | [TWAP with a single observation is a spot price](patterns/11-oracle-twap-single-observation.md) | High |
 | 12 | [Stale oracle price accepted without freshness checks](patterns/12-oracle-stale-price.md) | High |
+| 29 | [Oracle decimals mismatch (feed scale assumed, not read)](patterns/29-oracle-decimals-mismatch.md) | High to Critical |
 
 ## access-control
 
@@ -85,6 +86,18 @@ target before claiming it.
 | ID | Pattern | Typical severity |
 |---|---|---|
 | 27 | [AMM invariant checked with rounding in the trader's favor](patterns/27-amm-invariant-rounding.md) | High to Critical |
+
+## bridge
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 28 | [Bridge message replay (same message accepted twice, or on another chain)](patterns/28-bridge-replay.md) | Critical |
+
+## staking
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 30 | [Staking exit-queue DoS (unbounded queue jams withdrawals)](patterns/30-staking-exit-queue-dos.md) | Medium to High |
 
 ## How to use this index in an audit
 
