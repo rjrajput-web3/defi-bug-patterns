@@ -34,11 +34,12 @@ class PatternSearchTests(unittest.TestCase):
         ):
             self.assertIn(cls, r.stdout)
 
-    def test_list_shows_24_patterns(self):
+    def test_list_shows_all_patterns(self):
         r = run("list")
         self.assertEqual(r.returncode, 0)
         lines = [ln for ln in r.stdout.splitlines() if ln.strip()]
-        self.assertEqual(len(lines), 24)
+        expected = len(list((ROOT / "patterns").glob("*.md")))
+        self.assertEqual(len(lines), expected)
 
     def test_list_class_filter(self):
         r = run("list", "--class", "flash-loan")

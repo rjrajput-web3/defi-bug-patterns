@@ -1,6 +1,6 @@
 # Pattern Index
 
-30 patterns across 13 classes. Severity is the typical range when the
+33 patterns across 13 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -52,6 +52,7 @@ target before claiming it.
 | 16 | [Unsigned metadata appended to a signature](patterns/16-signature-unsigned-metadata.md) | High |
 | 17 | [Refund/cancel path doesn't invalidate the spent credential](patterns/17-signature-refund-replay.md) | High |
 | 18 | [Merkle multiproof accepts duplicate leaf indices](patterns/18-signature-merkle-duplicate-leaf.md) | High |
+| 31 | [Permit signature replay across chains (domain separator not chain-bound)](patterns/31-permit-cross-chain-replay.md) | High to Critical |
 
 ## reentrancy
 
@@ -60,6 +61,7 @@ target before claiming it.
 | 19 | [External call before state update (classic reentrancy)](patterns/19-reentrancy-call-before-update.md) | Critical |
 | 20 | [Hand-rolled reentrancy guard that reads/writes different slots](patterns/20-reentrancy-broken-transient-guard.md) | High |
 | 21 | [Deferred claimed-bitmap write (batch claim replay in one call)](patterns/21-reentrancy-deferred-claimed-bitmap.md) | High to Critical |
+| 33 | [Token-hook reentrancy (ERC-777 / ERC-1363 callbacks before state update)](patterns/33-token-hook-reentrancy.md) | High to Critical |
 
 ## rounding-precision
 
@@ -74,6 +76,7 @@ target before claiming it.
 | ID | Pattern | Typical severity |
 |---|---|---|
 | 25 | [Governance voting power read at execution time (flash-loan voting)](patterns/25-governance-flashloan-voting.md) | Critical |
+| 32 | [Governance timelock bypass (proposal lifecycle sequencing)](patterns/32-governance-timelock-bypass.md) | High to Critical |
 
 ## proxy-upgradeability
 
