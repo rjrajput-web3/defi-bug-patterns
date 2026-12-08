@@ -1,6 +1,6 @@
 # Pattern Index
 
-33 patterns across 13 classes. Severity is the typical range when the
+36 patterns across 13 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -62,6 +62,7 @@ target before claiming it.
 | 20 | [Hand-rolled reentrancy guard that reads/writes different slots](patterns/20-reentrancy-broken-transient-guard.md) | High |
 | 21 | [Deferred claimed-bitmap write (batch claim replay in one call)](patterns/21-reentrancy-deferred-claimed-bitmap.md) | High to Critical |
 | 33 | [Token-hook reentrancy (ERC-777 / ERC-1363 callbacks before state update)](patterns/33-token-hook-reentrancy.md) | High to Critical |
+| 34 | [Cross-function reentrancy via shared state](patterns/34-cross-function-reentrancy.md) | High to Critical |
 
 ## rounding-precision
 
@@ -89,6 +90,7 @@ target before claiming it.
 | ID | Pattern | Typical severity |
 |---|---|---|
 | 27 | [AMM invariant checked with rounding in the trader's favor](patterns/27-amm-invariant-rounding.md) | High to Critical |
+| 36 | [Swap slippage / deadline not enforced (attacker sets the price)](patterns/36-swap-slippage-deadline.md) | Medium to High |
 
 ## bridge
 
@@ -101,6 +103,7 @@ target before claiming it.
 | ID | Pattern | Typical severity |
 |---|---|---|
 | 30 | [Staking exit-queue DoS (unbounded queue jams withdrawals)](patterns/30-staking-exit-queue-dos.md) | Medium to High |
+| 35 | [Staking reward dilution via late joiner (reward-per-share computed before deposit)](patterns/35-staking-reward-dilution.md) | Medium to High |
 
 ## How to use this index in an audit
 
