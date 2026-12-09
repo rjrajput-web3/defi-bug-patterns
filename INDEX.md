@@ -1,6 +1,6 @@
 # Pattern Index
 
-36 patterns across 13 classes. Severity is the typical range when the
+39 patterns across 16 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -104,6 +104,24 @@ target before claiming it.
 |---|---|---|
 | 30 | [Staking exit-queue DoS (unbounded queue jams withdrawals)](patterns/30-staking-exit-queue-dos.md) | Medium to High |
 | 35 | [Staking reward dilution via late joiner (reward-per-share computed before deposit)](patterns/35-staking-reward-dilution.md) | Medium to High |
+
+## external-calls
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 37 | [Unchecked low-level call return value (failed transfer recorded as paid)](patterns/37-unchecked-low-level-call.md) | High to Critical |
+
+## token-standards
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 38 | [ERC-20 approve race condition (allowance change front-run)](patterns/38-erc20-approve-race.md) | Medium to High |
+
+## denial-of-service
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 39 | [Unbounded-loop gas griefing DoS (array growth bricks the function)](patterns/39-unbounded-loop-dos.md) | Medium to High |
 
 ## How to use this index in an audit
 

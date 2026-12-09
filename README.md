@@ -34,7 +34,7 @@ in `patterns/`; start from [`INDEX.md`](INDEX.md).
 
 | Path | What it is |
 |---|---|
-| `patterns/` | 36 patterns across 13 classes, one file each |
+| `patterns/` | 39 patterns across 16 classes, one file each |
 | `INDEX.md` | Full table: class, pattern, typical severity |
 | `checklists/PRE-AUDIT-CHECKLIST.md` | Run-before-you-report checklist: scope, mitigations, duplicates, proof |
 | `tools/pattern_search.py` | Stdlib CLI: list / search / show / classes |
@@ -50,7 +50,7 @@ Every pattern file follows the same structure:
 - **Fix** — the concrete patch.
 - **Audit checklist** — the checks to run on future targets.
 
-## The 11 classes
+## The 16 classes
 
 | Class | Patterns |
 |---|---|
@@ -64,7 +64,12 @@ Every pattern file follows the same structure:
 | `rounding-precision` | Scaled-vs-display mismatch, reward-per-token truncation, per-item floor vs aggregate |
 | `governance` | Flash-loan voting (no snapshot at proposal creation) |
 | `proxy-upgradeability` | Storage collisions, uninitialized implementation |
-| `amm` | Invariant rounding in the trader's favor |
+| `amm` | Invariant rounding in the trader's favor, slippage/deadline not enforced |
+| `bridge` | Message replay across chains |
+| `staking` | Exit-queue DoS, reward dilution via late joiner |
+| `external-calls` | Unchecked low-level call return value |
+| `token-standards` | ERC-20 approve race condition |
+| `denial-of-service` | Unbounded-loop gas griefing |
 
 ## House rules for using these patterns
 
