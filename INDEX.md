@@ -1,6 +1,6 @@
 # Pattern Index
 
-39 patterns across 16 classes. Severity is the typical range when the
+42 patterns across 16 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -44,6 +44,7 @@ target before claiming it.
 | 13 | [receive()/fallback writes a privileged role with weaker checks](patterns/13-access-receive-ownership.md) | Critical |
 | 14 | [tx.origin used for authentication](patterns/14-access-tx-origin.md) | High |
 | 15 | [Uninitialised owner / typo'd constructor / re-runnable initializer](patterns/15-access-uninitialised-owner.md) | Critical |
+| 42 | [Missing zero-address check on critical setters (irreversible bricking)](patterns/42-missing-zero-address-check.md) | Medium to High |
 
 ## signature
 
@@ -53,6 +54,7 @@ target before claiming it.
 | 17 | [Refund/cancel path doesn't invalidate the spent credential](patterns/17-signature-refund-replay.md) | High |
 | 18 | [Merkle multiproof accepts duplicate leaf indices](patterns/18-signature-merkle-duplicate-leaf.md) | High |
 | 31 | [Permit signature replay across chains (domain separator not chain-bound)](patterns/31-permit-cross-chain-replay.md) | High to Critical |
+| 41 | [Signature malleability (second valid signature for the same message)](patterns/41-signature-malleability.md) | Medium to High |
 
 ## reentrancy
 
@@ -110,6 +112,7 @@ target before claiming it.
 | ID | Pattern | Typical severity |
 |---|---|---|
 | 37 | [Unchecked low-level call return value (failed transfer recorded as paid)](patterns/37-unchecked-low-level-call.md) | High to Critical |
+| 40 | [Delegatecall to a user-controlled address (attacker code in your storage)](patterns/40-delegatecall-user-controlled.md) | Critical |
 
 ## token-standards
 

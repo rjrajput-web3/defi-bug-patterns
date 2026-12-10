@@ -34,7 +34,7 @@ in `patterns/`; start from [`INDEX.md`](INDEX.md).
 
 | Path | What it is |
 |---|---|
-| `patterns/` | 39 patterns across 16 classes, one file each |
+| `patterns/` | 42 patterns across 16 classes, one file each |
 | `INDEX.md` | Full table: class, pattern, typical severity |
 | `checklists/PRE-AUDIT-CHECKLIST.md` | Run-before-you-report checklist: scope, mitigations, duplicates, proof |
 | `tools/pattern_search.py` | Stdlib CLI: list / search / show / classes |
@@ -58,8 +58,8 @@ Every pattern file follows the same structure:
 | `lending` | Dust-borrow zero debt, liquidation without post-state check, spot-price collateral |
 | `flash-loan` | Arbitrary-call callback, fee charged to receiver, repayment checked on raw balance |
 | `oracle` | Single-DEX spot price, single-observation TWAP, stale prices |
-| `access-control` | `receive()` ownership writes, `tx.origin` auth, uninitialised owner |
-| `signature` | Unsigned metadata, refund-without-invalidation replay, Merkle duplicate leaves |
+| `access-control` | `receive()` ownership writes, `tx.origin` auth, uninitialised owner, zero-address bricking |
+| `signature` | Unsigned metadata, refund-without-invalidation replay, Merkle duplicate leaves, malleability twins |
 | `reentrancy` | Call-before-update, broken transient guard, deferred claimed-bitmap |
 | `rounding-precision` | Scaled-vs-display mismatch, reward-per-token truncation, per-item floor vs aggregate |
 | `governance` | Flash-loan voting (no snapshot at proposal creation) |
@@ -67,7 +67,7 @@ Every pattern file follows the same structure:
 | `amm` | Invariant rounding in the trader's favor, slippage/deadline not enforced |
 | `bridge` | Message replay across chains |
 | `staking` | Exit-queue DoS, reward dilution via late joiner |
-| `external-calls` | Unchecked low-level call return value |
+| `external-calls` | Unchecked low-level call return value, delegatecall to user-controlled address |
 | `token-standards` | ERC-20 approve race condition |
 | `denial-of-service` | Unbounded-loop gas griefing |
 
