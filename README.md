@@ -34,7 +34,7 @@ in `patterns/`; start from [`INDEX.md`](INDEX.md).
 
 | Path | What it is |
 |---|---|
-| `patterns/` | 42 patterns across 16 classes, one file each |
+| `patterns/` | 45 patterns across 17 classes, one file each |
 | `INDEX.md` | Full table: class, pattern, typical severity |
 | `checklists/PRE-AUDIT-CHECKLIST.md` | Run-before-you-report checklist: scope, mitigations, duplicates, proof |
 | `tools/pattern_search.py` | Stdlib CLI: list / search / show / classes |
@@ -50,7 +50,7 @@ Every pattern file follows the same structure:
 - **Fix** — the concrete patch.
 - **Audit checklist** — the checks to run on future targets.
 
-## The 16 classes
+## The 17 classes
 
 | Class | Patterns |
 |---|---|
@@ -64,12 +64,13 @@ Every pattern file follows the same structure:
 | `rounding-precision` | Scaled-vs-display mismatch, reward-per-token truncation, per-item floor vs aggregate |
 | `governance` | Flash-loan voting (no snapshot at proposal creation) |
 | `proxy-upgradeability` | Storage collisions, uninitialized implementation |
-| `amm` | Invariant rounding in the trader's favor, slippage/deadline not enforced |
+| `amm` | Invariant rounding in the trader's favor, slippage/deadline not enforced, front-runnable price updates |
 | `bridge` | Message replay across chains |
 | `staking` | Exit-queue DoS, reward dilution via late joiner |
 | `external-calls` | Unchecked low-level call return value, delegatecall to user-controlled address |
-| `token-standards` | ERC-20 approve race condition |
+| `token-standards` | ERC-20 approve race condition, unchecked transfer return value |
 | `denial-of-service` | Unbounded-loop gas griefing |
+| `time-and-randomness` | Block.timestamp dependence, miner-manipulable deadlines and randomness |
 
 ## House rules for using these patterns
 

@@ -1,6 +1,6 @@
 # Pattern Index
 
-42 patterns across 16 classes. Severity is the typical range when the
+45 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -93,6 +93,7 @@ target before claiming it.
 |---|---|---|
 | 27 | [AMM invariant checked with rounding in the trader's favor](patterns/27-amm-invariant-rounding.md) | High to Critical |
 | 36 | [Swap slippage / deadline not enforced (attacker sets the price)](patterns/36-swap-slippage-deadline.md) | Medium to High |
+| 45 | [Front-runnable price update (sandwichable oracle / quote)](patterns/45-front-runnable-price-update.md) | High to Critical |
 
 ## bridge
 
@@ -119,6 +120,13 @@ target before claiming it.
 | ID | Pattern | Typical severity |
 |---|---|---|
 | 38 | [ERC-20 approve race condition (allowance change front-run)](patterns/38-erc20-approve-race.md) | Medium to High |
+| 43 | [Unchecked ERC-20 transfer return value (missing SafeERC20)](patterns/43-unchecked-erc20-transfer-return.md) | High to Critical |
+
+## time-and-randomness
+
+| ID | Pattern | Typical severity |
+|---|---|---|
+| 44 | [Block.timestamp dependence (miner-manipulable time)](patterns/44-block-timestamp-dependence.md) | Medium to High |
 
 ## denial-of-service
 
