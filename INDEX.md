@@ -1,6 +1,6 @@
 # Pattern Index
 
-45 patterns across 17 classes. Severity is the typical range when the
+48 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -45,6 +45,7 @@ target before claiming it.
 | 14 | [tx.origin used for authentication](patterns/14-access-tx-origin.md) | High |
 | 15 | [Uninitialised owner / typo'd constructor / re-runnable initializer](patterns/15-access-uninitialised-owner.md) | Critical |
 | 42 | [Missing zero-address check on critical setters (irreversible bricking)](patterns/42-missing-zero-address-check.md) | Medium to High |
+| 47 | [Missing access control on mint/burn (anyone prints or destroys supply)](patterns/47-missing-access-control-mint-burn.md) | Critical |
 
 ## signature
 
@@ -55,6 +56,7 @@ target before claiming it.
 | 18 | [Merkle multiproof accepts duplicate leaf indices](patterns/18-signature-merkle-duplicate-leaf.md) | High |
 | 31 | [Permit signature replay across chains (domain separator not chain-bound)](patterns/31-permit-cross-chain-replay.md) | High to Critical |
 | 41 | [Signature malleability (second valid signature for the same message)](patterns/41-signature-malleability.md) | Medium to High |
+| 46 | [Permit deadline not enforced (expired signature still valid)](patterns/46-permit-deadline-not-enforced.md) | Medium to High |
 
 ## reentrancy
 
@@ -121,6 +123,7 @@ target before claiming it.
 |---|---|---|
 | 38 | [ERC-20 approve race condition (allowance change front-run)](patterns/38-erc20-approve-race.md) | Medium to High |
 | 43 | [Unchecked ERC-20 transfer return value (missing SafeERC20)](patterns/43-unchecked-erc20-transfer-return.md) | High to Critical |
+| 48 | [Unchecked token-hook / callback return (failed hook recorded as success)](patterns/48-unchecked-token-hook-return.md) | High |
 
 ## time-and-randomness
 

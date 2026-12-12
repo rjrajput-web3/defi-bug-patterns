@@ -34,7 +34,7 @@ in `patterns/`; start from [`INDEX.md`](INDEX.md).
 
 | Path | What it is |
 |---|---|
-| `patterns/` | 45 patterns across 17 classes, one file each |
+| `patterns/` | 48 patterns across 17 classes, one file each |
 | `INDEX.md` | Full table: class, pattern, typical severity |
 | `checklists/PRE-AUDIT-CHECKLIST.md` | Run-before-you-report checklist: scope, mitigations, duplicates, proof |
 | `tools/pattern_search.py` | Stdlib CLI: list / search / show / classes |
