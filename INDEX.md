@@ -1,6 +1,6 @@
 # Pattern Index
 
-48 patterns across 17 classes. Severity is the typical range when the
+51 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -27,6 +27,7 @@ target before claiming it.
 | 07 | [Flash loan with an arbitrary call (pool executes attacker calldata)](patterns/07-flashloan-arbitrary-call.md) | Critical |
 | 08 | [Fixed flash-loan fee charged to the receiver, not the caller](patterns/08-flashloan-fee-to-receiver.md) | High |
 | 09 | [Flash-loan repayment checked on raw balance only (deposit-back)](patterns/09-flashloan-repay-raw-balance.md) | Critical |
+| 49 | [Flash-loan callback reentrancy (state read mid-loan)](patterns/49-flashloan-callback-reentrancy.md) | High to Critical |
 
 ## oracle
 
@@ -36,6 +37,7 @@ target before claiming it.
 | 11 | [TWAP with a single observation is a spot price](patterns/11-oracle-twap-single-observation.md) | High |
 | 12 | [Stale oracle price accepted without freshness checks](patterns/12-oracle-stale-price.md) | High |
 | 29 | [Oracle decimals mismatch (feed scale assumed, not read)](patterns/29-oracle-decimals-mismatch.md) | High to Critical |
+| 50 | [Price-feed heartbeat ignored (staleness window wider than the feed)](patterns/50-oracle-heartbeat-ignored.md) | High |
 
 ## access-control
 
@@ -124,6 +126,7 @@ target before claiming it.
 | 38 | [ERC-20 approve race condition (allowance change front-run)](patterns/38-erc20-approve-race.md) | Medium to High |
 | 43 | [Unchecked ERC-20 transfer return value (missing SafeERC20)](patterns/43-unchecked-erc20-transfer-return.md) | High to Critical |
 | 48 | [Unchecked token-hook / callback return (failed hook recorded as success)](patterns/48-unchecked-token-hook-return.md) | High |
+| 51 | [Allowance not decremented on transferFrom (one approval, infinite spend)](patterns/51-allowance-not-decremented.md) | Critical |
 
 ## time-and-randomness
 

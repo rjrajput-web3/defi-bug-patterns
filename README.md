@@ -34,7 +34,7 @@ in `patterns/`; start from [`INDEX.md`](INDEX.md).
 
 | Path | What it is |
 |---|---|
-| `patterns/` | 48 patterns across 17 classes, one file each |
+| `patterns/` | 51 patterns across 17 classes, one file each |
 | `INDEX.md` | Full table: class, pattern, typical severity |
 | `checklists/PRE-AUDIT-CHECKLIST.md` | Run-before-you-report checklist: scope, mitigations, duplicates, proof |
 | `tools/pattern_search.py` | Stdlib CLI: list / search / show / classes |
@@ -56,8 +56,8 @@ Every pattern file follows the same structure:
 |---|---|
 | `vault-accounting` | Donation-broken invariants, first-deposit inflation, fee-on-transfer over-credit |
 | `lending` | Dust-borrow zero debt, liquidation without post-state check, spot-price collateral |
-| `flash-loan` | Arbitrary-call callback, fee charged to receiver, repayment checked on raw balance |
-| `oracle` | Single-DEX spot price, single-observation TWAP, stale prices |
+| `flash-loan` | Arbitrary-call callback, fee charged to receiver, repayment checked on raw balance, callback reentrancy |
+| `oracle` | Single-DEX spot price, single-observation TWAP, stale prices, heartbeat ignored |
 | `access-control` | `receive()` ownership writes, `tx.origin` auth, uninitialised owner, zero-address bricking |
 | `signature` | Unsigned metadata, refund-without-invalidation replay, Merkle duplicate leaves, malleability twins |
 | `reentrancy` | Call-before-update, broken transient guard, deferred claimed-bitmap |
@@ -68,7 +68,7 @@ Every pattern file follows the same structure:
 | `bridge` | Message replay across chains |
 | `staking` | Exit-queue DoS, reward dilution via late joiner |
 | `external-calls` | Unchecked low-level call return value, delegatecall to user-controlled address |
-| `token-standards` | ERC-20 approve race condition, unchecked transfer return value |
+| `token-standards` | ERC-20 approve race condition, unchecked transfer return value, allowance not decremented |
 | `denial-of-service` | Unbounded-loop gas griefing |
 | `time-and-randomness` | Block.timestamp dependence, miner-manipulable deadlines and randomness |
 
