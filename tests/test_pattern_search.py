@@ -45,7 +45,12 @@ class PatternSearchTests(unittest.TestCase):
         r = run("list", "--class", "flash-loan")
         self.assertEqual(r.returncode, 0)
         lines = [ln for ln in r.stdout.splitlines() if ln.strip()]
-        self.assertEqual(len(lines), 3)
+        expected = sum(
+            1
+            for p in (ROOT / "patterns").glob("*.md")
+            if "Class: flash-loan" in p.read_text()
+        )
+        self.assertEqual(len(lines), expected)
         self.assertTrue(all("[flash-loan]" in ln for ln in lines))
 
     def test_search_finds_donation(self):

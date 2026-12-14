@@ -1,6 +1,6 @@
 # Pattern Index
 
-51 patterns across 17 classes. Severity is the typical range when the
+54 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -11,6 +11,7 @@ target before claiming it.
 | 01 | [Vault donation breaks a strict share/balance invariant](patterns/01-vault-donation-invariant.md) | High (permanent DoS) to Critical |
 | 02 | [First-deposit inflation and virtual-offset inversion](patterns/02-vault-first-deposit-inflation.md) | High to Critical |
 | 03 | [Escrow credited from requested amount, not amount received](patterns/03-vault-fee-on-transfer-overcredit.md) | High to Critical |
+| 54 | [ERC-4626 preview vs actual mismatch (previewDeposit lies)](patterns/54-erc4626-preview-mismatch.md) | Medium to High |
 
 ## lending
 
@@ -38,6 +39,7 @@ target before claiming it.
 | 12 | [Stale oracle price accepted without freshness checks](patterns/12-oracle-stale-price.md) | High |
 | 29 | [Oracle decimals mismatch (feed scale assumed, not read)](patterns/29-oracle-decimals-mismatch.md) | High to Critical |
 | 50 | [Price-feed heartbeat ignored (staleness window wider than the feed)](patterns/50-oracle-heartbeat-ignored.md) | High |
+| 53 | [L2 sequencer uptime feed ignored (stale price after sequencer restart)](patterns/53-sequencer-uptime-ignored.md) | High |
 
 ## access-control
 
@@ -69,6 +71,7 @@ target before claiming it.
 | 21 | [Deferred claimed-bitmap write (batch claim replay in one call)](patterns/21-reentrancy-deferred-claimed-bitmap.md) | High to Critical |
 | 33 | [Token-hook reentrancy (ERC-777 / ERC-1363 callbacks before state update)](patterns/33-token-hook-reentrancy.md) | High to Critical |
 | 34 | [Cross-function reentrancy via shared state](patterns/34-cross-function-reentrancy.md) | High to Critical |
+| 52 | [Read-only reentrancy (view functions lie mid-callback)](patterns/52-read-only-reentrancy.md) | High to Critical |
 
 ## rounding-precision
 
