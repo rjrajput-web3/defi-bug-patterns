@@ -1,6 +1,6 @@
 # Pattern Index
 
-54 patterns across 17 classes. Severity is the typical range when the
+57 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -12,6 +12,7 @@ target before claiming it.
 | 02 | [First-deposit inflation and virtual-offset inversion](patterns/02-vault-first-deposit-inflation.md) | High to Critical |
 | 03 | [Escrow credited from requested amount, not amount received](patterns/03-vault-fee-on-transfer-overcredit.md) | High to Critical |
 | 54 | [ERC-4626 preview vs actual mismatch (previewDeposit lies)](patterns/54-erc4626-preview-mismatch.md) | Medium to High |
+| 57 | [Tokens locked in contract with no rescue path](patterns/57-tokens-locked-no-rescue.md) | Medium to High |
 
 ## lending
 
@@ -40,6 +41,7 @@ target before claiming it.
 | 29 | [Oracle decimals mismatch (feed scale assumed, not read)](patterns/29-oracle-decimals-mismatch.md) | High to Critical |
 | 50 | [Price-feed heartbeat ignored (staleness window wider than the feed)](patterns/50-oracle-heartbeat-ignored.md) | High |
 | 53 | [L2 sequencer uptime feed ignored (stale price after sequencer restart)](patterns/53-sequencer-uptime-ignored.md) | High |
+| 56 | [Oracle deviation check missing (one bad print reprices everything)](patterns/56-oracle-deviation-check-missing.md) | High to Critical |
 
 ## access-control
 
@@ -61,6 +63,7 @@ target before claiming it.
 | 31 | [Permit signature replay across chains (domain separator not chain-bound)](patterns/31-permit-cross-chain-replay.md) | High to Critical |
 | 41 | [Signature malleability (second valid signature for the same message)](patterns/41-signature-malleability.md) | Medium to High |
 | 46 | [Permit deadline not enforced (expired signature still valid)](patterns/46-permit-deadline-not-enforced.md) | Medium to High |
+| 55 | [Signature nonce not incremented (one signature, unlimited replay)](patterns/55-signature-nonce-not-incremented.md) | High to Critical |
 
 ## reentrancy
 
