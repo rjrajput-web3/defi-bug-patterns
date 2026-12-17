@@ -1,6 +1,6 @@
 # Pattern Index
 
-57 patterns across 17 classes. Severity is the typical range when the
+63 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -13,6 +13,7 @@ target before claiming it.
 | 03 | [Escrow credited from requested amount, not amount received](patterns/03-vault-fee-on-transfer-overcredit.md) | High to Critical |
 | 54 | [ERC-4626 preview vs actual mismatch (previewDeposit lies)](patterns/54-erc4626-preview-mismatch.md) | Medium to High |
 | 57 | [Tokens locked in contract with no rescue path](patterns/57-tokens-locked-no-rescue.md) | Medium to High |
+| 62 | [Vault cached totalAssets goes stale (shares priced on old balance)](patterns/62-vault-cached-total-assets-staleness.md) | High |
 
 ## lending
 
@@ -20,6 +21,7 @@ target before claiming it.
 |---|---|---|
 | 04 | [Dust borrow records zero debt (scaled-vs-display mismatch)](patterns/04-lending-dust-borrow-zero-debt.md) | High to Critical |
 | 05 | [Liquidation validates pre-state only (no post-state health check)](patterns/05-lending-liquidation-no-postcheck.md) | Medium to High |
+| 60 | [Liquidation close factor / bonus uncapped (whole position seized)](patterns/60-liquidation-close-factor-uncapped.md) | Medium to High |
 | 06 | [Single-pool spot price used as lending collateral price](patterns/06-lending-spot-price-collateral.md) | Critical |
 
 ## flash-loan
@@ -42,6 +44,7 @@ target before claiming it.
 | 50 | [Price-feed heartbeat ignored (staleness window wider than the feed)](patterns/50-oracle-heartbeat-ignored.md) | High |
 | 53 | [L2 sequencer uptime feed ignored (stale price after sequencer restart)](patterns/53-sequencer-uptime-ignored.md) | High |
 | 56 | [Oracle deviation check missing (one bad print reprices everything)](patterns/56-oracle-deviation-check-missing.md) | High to Critical |
+| 58 | [Unchecked oracle answer sign (negative price cast to huge uint)](patterns/58-oracle-negative-answer.md) | High to Critical |
 
 ## access-control
 
@@ -90,6 +93,7 @@ target before claiming it.
 |---|---|---|
 | 25 | [Governance voting power read at execution time (flash-loan voting)](patterns/25-governance-flashloan-voting.md) | Critical |
 | 32 | [Governance timelock bypass (proposal lifecycle sequencing)](patterns/32-governance-timelock-bypass.md) | High to Critical |
+| 59 | [Governance proposal executed twice (no executed flag / queue replay)](patterns/59-governance-proposal-executed-twice.md) | High to Critical |
 
 ## proxy-upgradeability
 
@@ -104,12 +108,14 @@ target before claiming it.
 | 27 | [AMM invariant checked with rounding in the trader's favor](patterns/27-amm-invariant-rounding.md) | High to Critical |
 | 36 | [Swap slippage / deadline not enforced (attacker sets the price)](patterns/36-swap-slippage-deadline.md) | Medium to High |
 | 45 | [Front-runnable price update (sandwichable oracle / quote)](patterns/45-front-runnable-price-update.md) | High to Critical |
+| 61 | [Zap / add-liquidity slippage not enforced (LP minted at attacker price)](patterns/61-zap-liquidity-slippage-missing.md) | Medium to High |
 
 ## bridge
 
 | ID | Pattern | Typical severity |
 |---|---|---|
 | 28 | [Bridge message replay (same message accepted twice, or on another chain)](patterns/28-bridge-replay.md) | Critical |
+| 63 | [Bridge message replay across forks (chain-id not bound to message)](patterns/63-bridge-message-replay-across-forks.md) | Critical |
 
 ## staking
 
