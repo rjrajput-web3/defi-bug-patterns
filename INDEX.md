@@ -1,6 +1,6 @@
 # Pattern Index
 
-63 patterns across 17 classes. Severity is the typical range when the
+66 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -23,6 +23,7 @@ target before claiming it.
 | 05 | [Liquidation validates pre-state only (no post-state health check)](patterns/05-lending-liquidation-no-postcheck.md) | Medium to High |
 | 60 | [Liquidation close factor / bonus uncapped (whole position seized)](patterns/60-liquidation-close-factor-uncapped.md) | Medium to High |
 | 06 | [Single-pool spot price used as lending collateral price](patterns/06-lending-spot-price-collateral.md) | Critical |
+| 65 | [Borrow cap checked before interest accrual (cap bypass by stale debt)](patterns/65-borrow-cap-checked-before-accrual.md) | Medium to High |
 
 ## flash-loan
 
@@ -123,6 +124,7 @@ target before claiming it.
 |---|---|---|
 | 30 | [Staking exit-queue DoS (unbounded queue jams withdrawals)](patterns/30-staking-exit-queue-dos.md) | Medium to High |
 | 35 | [Staking reward dilution via late joiner (reward-per-share computed before deposit)](patterns/35-staking-reward-dilution.md) | Medium to High |
+| 66 | [Staking reward index not settled on transfer (rewards follow the wrong holder)](patterns/66-staking-reward-index-transfer.md) | Medium to High |
 
 ## external-calls
 
@@ -139,6 +141,7 @@ target before claiming it.
 | 43 | [Unchecked ERC-20 transfer return value (missing SafeERC20)](patterns/43-unchecked-erc20-transfer-return.md) | High to Critical |
 | 48 | [Unchecked token-hook / callback return (failed hook recorded as success)](patterns/48-unchecked-token-hook-return.md) | High |
 | 51 | [Allowance not decremented on transferFrom (one approval, infinite spend)](patterns/51-allowance-not-decremented.md) | Critical |
+| 64 | [Rebasing token balance assumption (shares priced on a moving balance)](patterns/64-rebasing-token-balance-assumption.md) | High to Critical |
 
 ## time-and-randomness
 
