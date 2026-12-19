@@ -1,6 +1,6 @@
 # Pattern Index
 
-66 patterns across 17 classes. Severity is the typical range when the
+69 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -68,6 +68,7 @@ target before claiming it.
 | 41 | [Signature malleability (second valid signature for the same message)](patterns/41-signature-malleability.md) | Medium to High |
 | 46 | [Permit deadline not enforced (expired signature still valid)](patterns/46-permit-deadline-not-enforced.md) | Medium to High |
 | 55 | [Signature nonce not incremented (one signature, unlimited replay)](patterns/55-signature-nonce-not-incremented.md) | High to Critical |
+| 67 | [Permit front-run griefing (atomic permit-and-act broken by a copied signature)](patterns/67-permit-front-run-griefing.md) | Low to Medium |
 
 ## reentrancy
 
@@ -110,6 +111,7 @@ target before claiming it.
 | 36 | [Swap slippage / deadline not enforced (attacker sets the price)](patterns/36-swap-slippage-deadline.md) | Medium to High |
 | 45 | [Front-runnable price update (sandwichable oracle / quote)](patterns/45-front-runnable-price-update.md) | High to Critical |
 | 61 | [Zap / add-liquidity slippage not enforced (LP minted at attacker price)](patterns/61-zap-liquidity-slippage-missing.md) | Medium to High |
+| 69 | [AMM tick-boundary fee misaccounting (fees credited to the wrong range)](patterns/69-amm-tick-boundary-fee-misaccounting.md) | Medium to High |
 
 ## bridge
 
@@ -125,6 +127,7 @@ target before claiming it.
 | 30 | [Staking exit-queue DoS (unbounded queue jams withdrawals)](patterns/30-staking-exit-queue-dos.md) | Medium to High |
 | 35 | [Staking reward dilution via late joiner (reward-per-share computed before deposit)](patterns/35-staking-reward-dilution.md) | Medium to High |
 | 66 | [Staking reward index not settled on transfer (rewards follow the wrong holder)](patterns/66-staking-reward-index-transfer.md) | Medium to High |
+| 68 | [Vesting revocation race (claim and revoke settle on different snapshots)](patterns/68-vesting-revocation-race.md) | Medium to High |
 
 ## external-calls
 
