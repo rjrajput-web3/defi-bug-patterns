@@ -1,6 +1,6 @@
 # Pattern Index
 
-69 patterns across 17 classes. Severity is the typical range when the
+72 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -14,6 +14,7 @@ target before claiming it.
 | 54 | [ERC-4626 preview vs actual mismatch (previewDeposit lies)](patterns/54-erc4626-preview-mismatch.md) | Medium to High |
 | 57 | [Tokens locked in contract with no rescue path](patterns/57-tokens-locked-no-rescue.md) | Medium to High |
 | 62 | [Vault cached totalAssets goes stale (shares priced on old balance)](patterns/62-vault-cached-total-assets-staleness.md) | High |
+| 71 | [Share-price donation via skim (excess balance harvested by the next caller)](patterns/71-share-price-donation-skim.md) | Medium to High |
 
 ## lending
 
@@ -24,6 +25,7 @@ target before claiming it.
 | 60 | [Liquidation close factor / bonus uncapped (whole position seized)](patterns/60-liquidation-close-factor-uncapped.md) | Medium to High |
 | 06 | [Single-pool spot price used as lending collateral price](patterns/06-lending-spot-price-collateral.md) | Critical |
 | 65 | [Borrow cap checked before interest accrual (cap bypass by stale debt)](patterns/65-borrow-cap-checked-before-accrual.md) | Medium to High |
+| 70 | [Liquidation bonus paid in the wrong asset (bonus priced in debt, seized in collateral)](patterns/70-liquidation-bonus-wrong-asset.md) | Medium to High |
 
 ## flash-loan
 
@@ -46,6 +48,7 @@ target before claiming it.
 | 53 | [L2 sequencer uptime feed ignored (stale price after sequencer restart)](patterns/53-sequencer-uptime-ignored.md) | High |
 | 56 | [Oracle deviation check missing (one bad print reprices everything)](patterns/56-oracle-deviation-check-missing.md) | High to Critical |
 | 58 | [Unchecked oracle answer sign (negative price cast to huge uint)](patterns/58-oracle-negative-answer.md) | High to Critical |
+| 72 | [Oracle round id not checked (incomplete round accepted as final)](patterns/72-oracle-round-id-not-checked.md) | Medium to High |
 
 ## access-control
 
