@@ -1,6 +1,6 @@
 # Pattern Index
 
-72 patterns across 17 classes. Severity is the typical range when the
+75 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -26,6 +26,7 @@ target before claiming it.
 | 06 | [Single-pool spot price used as lending collateral price](patterns/06-lending-spot-price-collateral.md) | Critical |
 | 65 | [Borrow cap checked before interest accrual (cap bypass by stale debt)](patterns/65-borrow-cap-checked-before-accrual.md) | Medium to High |
 | 70 | [Liquidation bonus paid in the wrong asset (bonus priced in debt, seized in collateral)](patterns/70-liquidation-bonus-wrong-asset.md) | Medium to High |
+| 73 | [Signed intent / keeper order expiry not enforced (stale order executed at a moved price)](patterns/73-intent-order-expiry-not-enforced.md) | Medium to High |
 
 ## flash-loan
 
@@ -99,6 +100,7 @@ target before claiming it.
 | 25 | [Governance voting power read at execution time (flash-loan voting)](patterns/25-governance-flashloan-voting.md) | Critical |
 | 32 | [Governance timelock bypass (proposal lifecycle sequencing)](patterns/32-governance-timelock-bypass.md) | High to Critical |
 | 59 | [Governance proposal executed twice (no executed flag / queue replay)](patterns/59-governance-proposal-executed-twice.md) | High to Critical |
+| 74 | [Governance quorum read from live supply (quorum shrinks or grows after voting opens)](patterns/74-governance-quorum-snapshot-manipulation.md) | High to Critical |
 
 ## proxy-upgradeability
 
@@ -115,6 +117,7 @@ target before claiming it.
 | 45 | [Front-runnable price update (sandwichable oracle / quote)](patterns/45-front-runnable-price-update.md) | High to Critical |
 | 61 | [Zap / add-liquidity slippage not enforced (LP minted at attacker price)](patterns/61-zap-liquidity-slippage-missing.md) | Medium to High |
 | 69 | [AMM tick-boundary fee misaccounting (fees credited to the wrong range)](patterns/69-amm-tick-boundary-fee-misaccounting.md) | Medium to High |
+| 75 | [Fee-on-transfer token in an AMM pair (reserves credited with the requested amount)](patterns/75-fee-on-transfer-amm-reserves.md) | High to Critical |
 
 ## bridge
 
