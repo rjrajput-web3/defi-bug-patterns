@@ -1,6 +1,6 @@
 # Pattern Index
 
-78 patterns across 17 classes. Severity is the typical range when the
+81 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -28,6 +28,7 @@ target before claiming it.
 | 65 | [Borrow cap checked before interest accrual (cap bypass by stale debt)](patterns/65-borrow-cap-checked-before-accrual.md) | Medium to High |
 | 70 | [Liquidation bonus paid in the wrong asset (bonus priced in debt, seized in collateral)](patterns/70-liquidation-bonus-wrong-asset.md) | Medium to High |
 | 73 | [Signed intent / keeper order expiry not enforced (stale order executed at a moved price)](patterns/73-intent-order-expiry-not-enforced.md) | Medium to High |
+| 79 | [Liquidation auction priced on a stale start price (collateral sold below market)](patterns/79-liquidation-auction-stale-price.md) | High |
 
 ## flash-loan
 
@@ -74,6 +75,7 @@ target before claiming it.
 | 46 | [Permit deadline not enforced (expired signature still valid)](patterns/46-permit-deadline-not-enforced.md) | Medium to High |
 | 55 | [Signature nonce not incremented (one signature, unlimited replay)](patterns/55-signature-nonce-not-incremented.md) | High to Critical |
 | 67 | [Permit front-run griefing (atomic permit-and-act broken by a copied signature)](patterns/67-permit-front-run-griefing.md) | Low to Medium |
+| 81 | [Permit2 allowance expiry not enforced (expired allowance still spendable)](patterns/81-permit2-allowance-expiry.md) | Medium to High |
 
 ## reentrancy
 
@@ -137,6 +139,7 @@ target before claiming it.
 | 66 | [Staking reward index not settled on transfer (rewards follow the wrong holder)](patterns/66-staking-reward-index-transfer.md) | Medium to High |
 | 68 | [Vesting revocation race (claim and revoke settle on different snapshots)](patterns/68-vesting-revocation-race.md) | Medium to High |
 | 78 | [Staking slashing index lag (withdrawals priced before the slash lands)](patterns/78-staking-slashing-index-lag.md) | High |
+| 80 | [Restaking withdrawal queue (queued exit still slashable, or slash evaded by queueing)](patterns/80-restaking-withdrawal-queue.md) | High |
 
 ## external-calls
 
