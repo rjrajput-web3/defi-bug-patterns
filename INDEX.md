@@ -1,6 +1,6 @@
 # Pattern Index
 
-81 patterns across 17 classes. Severity is the typical range when the
+84 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -16,6 +16,7 @@ target before claiming it.
 | 62 | [Vault cached totalAssets goes stale (shares priced on old balance)](patterns/62-vault-cached-total-assets-staleness.md) | High |
 | 71 | [Share-price donation via skim (excess balance harvested by the next caller)](patterns/71-share-price-donation-skim.md) | Medium to High |
 | 76 | [ERC-4626 inflation via fee token (deposit credited gross, vault receives net)](patterns/76-erc4626-inflation-fee-token.md) | High to Critical |
+| 82 | [ERC-4626 fee-on-exit double charge (fee taken in shares and again in assets)](patterns/82-erc4626-fee-on-exit-double-charge.md) | Medium to High |
 
 ## lending
 
@@ -29,6 +30,7 @@ target before claiming it.
 | 70 | [Liquidation bonus paid in the wrong asset (bonus priced in debt, seized in collateral)](patterns/70-liquidation-bonus-wrong-asset.md) | Medium to High |
 | 73 | [Signed intent / keeper order expiry not enforced (stale order executed at a moved price)](patterns/73-intent-order-expiry-not-enforced.md) | Medium to High |
 | 79 | [Liquidation auction priced on a stale start price (collateral sold below market)](patterns/79-liquidation-auction-stale-price.md) | High |
+| 84 | [Lending kink-rate manipulation (utilisation pushed over the kink to spike borrow rates)](patterns/84-lending-kink-rate-manipulation.md) | Medium to High |
 
 ## flash-loan
 
@@ -129,6 +131,7 @@ target before claiming it.
 | 28 | [Bridge message replay (same message accepted twice, or on another chain)](patterns/28-bridge-replay.md) | Critical |
 | 63 | [Bridge message replay across forks (chain-id not bound to message)](patterns/63-bridge-message-replay-across-forks.md) | Critical |
 | 77 | [Bridge validator threshold change without in-flight message protection](patterns/77-bridge-validator-threshold-change.md) | High to Critical |
+| 83 | [Bridge message expiry not enforced (stale message executed at a moved state)](patterns/83-bridge-message-expiry-not-enforced.md) | High |
 
 ## staking
 
