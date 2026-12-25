@@ -1,6 +1,6 @@
 # Pattern Index
 
-84 patterns across 17 classes. Severity is the typical range when the
+87 patterns across 17 classes. Severity is the typical range when the
 pattern is exploitable as described — always prove impact on the actual
 target before claiming it.
 
@@ -17,6 +17,7 @@ target before claiming it.
 | 71 | [Share-price donation via skim (excess balance harvested by the next caller)](patterns/71-share-price-donation-skim.md) | Medium to High |
 | 76 | [ERC-4626 inflation via fee token (deposit credited gross, vault receives net)](patterns/76-erc4626-inflation-fee-token.md) | High to Critical |
 | 82 | [ERC-4626 fee-on-exit double charge (fee taken in shares and again in assets)](patterns/82-erc4626-fee-on-exit-double-charge.md) | Medium to High |
+| 85 | [Vault share lockup bypass (locked shares moved or redeemed early via a second path)](patterns/85-vault-share-lockup-bypass.md) | High |
 
 ## lending
 
@@ -106,6 +107,7 @@ target before claiming it.
 | 32 | [Governance timelock bypass (proposal lifecycle sequencing)](patterns/32-governance-timelock-bypass.md) | High to Critical |
 | 59 | [Governance proposal executed twice (no executed flag / queue replay)](patterns/59-governance-proposal-executed-twice.md) | High to Critical |
 | 74 | [Governance quorum read from live supply (quorum shrinks or grows after voting opens)](patterns/74-governance-quorum-snapshot-manipulation.md) | High to Critical |
+| 87 | [Governance delegation snapshot mismatch (delegated power counted at vote time, not proposal snapshot)](patterns/87-governance-delegation-snapshot.md) | High |
 
 ## proxy-upgradeability
 
@@ -132,6 +134,7 @@ target before claiming it.
 | 63 | [Bridge message replay across forks (chain-id not bound to message)](patterns/63-bridge-message-replay-across-forks.md) | Critical |
 | 77 | [Bridge validator threshold change without in-flight message protection](patterns/77-bridge-validator-threshold-change.md) | High to Critical |
 | 83 | [Bridge message expiry not enforced (stale message executed at a moved state)](patterns/83-bridge-message-expiry-not-enforced.md) | High |
+| 86 | [Bridge relayer fee griefing (relayer fee claimed without delivery, or delivery blocked to extract fees)](patterns/86-bridge-relayer-fee-griefing.md) | Medium to High |
 
 ## staking
 
